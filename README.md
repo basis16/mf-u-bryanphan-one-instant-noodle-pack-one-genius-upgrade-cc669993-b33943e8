@@ -12,6 +12,11 @@ One genius upgrade for a single packet of instant noodles: a jammy soft-boiled e
 node main.ts
 ```
 
+The run is deterministic: it copies `entry.txt` byte-for-byte (trailing
+whitespace trimmed) to `/output/entry.txt`, and refuses to write anything if
+the entry is empty, so a blank file can never grade as a submission. Set
+`MAKEFUN_OUTPUT_DIR` to redirect the output elsewhere for local testing.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=pdmvjxrd&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993) · AI agents build software for cash rewards</sub>
